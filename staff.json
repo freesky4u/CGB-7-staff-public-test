@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "mode": "test",
+  "revision": 1,
+  "employees": [
+    {
+      "id": "test-1",
+      "name": "Тестовый Сотрудник",
+      "stat": "001-001",
+      "tag": "111111111111111111",
+      "rank": 10,
+      "last_promotion_at": null
+    },
+    {
+      "id": "test-2",
+      "name": "Учебный Пример",
+      "stat": "002-002",
+      "tag": "222222222222222222",
+      "rank": 9,
+      "last_promotion_at": null
+    }
+  ],
+  "requests": [],
+  "sanctions": [
+    {
+      "id": "b13d6458-6a97-4477-b6b9-1d1e1fd0ea80",
+      "employee_id": "test-1",
+      "type": "warning",
+      "reason": "Тестовое предупреждение",
+      "issued_at": "2026-12-27T21:07:39.942Z",
+      "expires_at": "2027-01-03T21:07:39.942Z",
+      "cancelled_at": null
+    }
+  ]
+}
