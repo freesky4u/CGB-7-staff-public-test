@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 16,
+  "revision": 17,
   "employees": [
     {
       "id": "test-1",
@@ -65,6 +65,22 @@
     }
   ],
   "requests": [
+    {
+      "name": "Тестовый Проверяющий",
+      "stat": "987-654",
+      "tag": "999999999999999999",
+      "rank": 10,
+      "id": "20015759-0f3a-4688-aa49-39972bd8cfb7",
+      "employee_id": null,
+      "kind": "promotion",
+      "link": "https://discord.com/channels/1367600737579958312/999999999999999997/999999999999999998",
+      "target_rank": 9,
+      "when": "no",
+      "created_at": "2026-12-28T14:18:41.075Z",
+      "status": "pending",
+      "decision_at": null,
+      "decision_reason": ""
+    },
     {
       "name": "Евгений Лысенков",
       "stat": "130-262",
