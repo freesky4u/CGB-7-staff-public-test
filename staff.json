@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 12,
+  "revision": 13,
   "employees": [
     {
       "id": "test-1",
@@ -52,6 +52,14 @@
       "tag": "1445326002921275395",
       "rank": 8,
       "last_promotion_at": "2026-12-28T12:49:30.685Z"
+    },
+    {
+      "id": "2a285273-c3c7-499b-acc6-6da71e1a6a94",
+      "name": "Кузнецов Максим",
+      "stat": "651-323",
+      "tag": "1076897245288464406",
+      "rank": 7,
+      "last_promotion_at": "2026-12-28T13:03:09.888Z"
     }
   ],
   "requests": [
@@ -61,14 +69,14 @@
       "tag": "1076897245288464406",
       "rank": 8,
       "id": "cc68603b-9033-419b-99b7-925e0b695c75",
-      "employee_id": null,
+      "employee_id": "2a285273-c3c7-499b-acc6-6da71e1a6a94",
       "kind": "promotion",
       "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1587084266729242628",
       "target_rank": 7,
       "when": "no",
       "created_at": "2026-12-28T12:52:56.078Z",
-      "status": "pending",
-      "decision_at": null,
+      "status": "approved",
+      "decision_at": "2026-12-28T13:03:09.888Z",
       "decision_reason": ""
     },
     {
