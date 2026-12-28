@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 21,
+  "revision": 22,
   "employees": [
     {
       "id": "test-1",
@@ -81,6 +81,22 @@
     }
   ],
   "requests": [
+    {
+      "name": "Гусько Андрей",
+      "stat": "812-480",
+      "tag": "1155448417200373861",
+      "rank": 10,
+      "id": "4fe49026-4e1f-42ab-a46d-b803daa0977e",
+      "employee_id": null,
+      "kind": "promotion",
+      "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1587178657602998364",
+      "target_rank": 9,
+      "when": "unknown",
+      "created_at": "2026-12-28T19:18:01.726Z",
+      "status": "pending",
+      "decision_at": null,
+      "decision_reason": ""
+    },
     {
       "name": "Монаков Максим",
       "stat": "545-898",
