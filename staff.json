@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 8,
+  "revision": 9,
   "employees": [
     {
       "id": "test-1",
@@ -39,6 +39,22 @@
     }
   ],
   "requests": [
+    {
+      "name": "Данил Лебедев",
+      "stat": "888-156",
+      "tag": "1568553578233204748",
+      "rank": 7,
+      "id": "f9fb89a6-8003-4b80-a820-ca741872278a",
+      "employee_id": null,
+      "kind": "promotion",
+      "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1587087435211219078",
+      "target_rank": 6,
+      "when": "no",
+      "created_at": "2026-12-28T12:49:07.973Z",
+      "status": "pending",
+      "decision_at": null,
+      "decision_reason": ""
+    },
     {
       "name": "Борис Олигархович",
       "stat": "504-924",
