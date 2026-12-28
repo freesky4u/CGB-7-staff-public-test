@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 15,
+  "revision": 16,
   "employees": [
     {
       "id": "test-1",
@@ -65,6 +65,22 @@
     }
   ],
   "requests": [
+    {
+      "name": "Евгений Лысенков",
+      "stat": "130-262",
+      "tag": "1216439373646659605",
+      "rank": 10,
+      "id": "b778520d-9002-4946-abfb-3953734bad2f",
+      "employee_id": null,
+      "kind": "promotion",
+      "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1587102249878818878",
+      "target_rank": 9,
+      "when": "no",
+      "created_at": "2026-12-28T13:51:06.594Z",
+      "status": "pending",
+      "decision_at": null,
+      "decision_reason": ""
+    },
     {
       "name": "Егор Летов",
       "stat": "959-994",
