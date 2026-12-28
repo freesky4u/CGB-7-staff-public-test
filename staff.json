@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 9,
+  "revision": 10,
   "employees": [
     {
       "id": "test-1",
@@ -36,6 +36,14 @@
       "tag": "809027712999358465",
       "rank": 6,
       "last_promotion_at": "2026-12-27T21:46:42.023Z"
+    },
+    {
+      "id": "c24b0b04-694e-438d-a57b-ca6022db09f2",
+      "name": "Данил Лебедев",
+      "stat": "888-156",
+      "tag": "1568553578233204748",
+      "rank": 6,
+      "last_promotion_at": "2026-12-28T12:49:24.270Z"
     }
   ],
   "requests": [
@@ -45,14 +53,14 @@
       "tag": "1568553578233204748",
       "rank": 7,
       "id": "f9fb89a6-8003-4b80-a820-ca741872278a",
-      "employee_id": null,
+      "employee_id": "c24b0b04-694e-438d-a57b-ca6022db09f2",
       "kind": "promotion",
       "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1587087435211219078",
       "target_rank": 6,
       "when": "no",
       "created_at": "2026-12-28T12:49:07.973Z",
-      "status": "pending",
-      "decision_at": null,
+      "status": "approved",
+      "decision_at": "2026-12-28T12:49:24.270Z",
       "decision_reason": ""
     },
     {
