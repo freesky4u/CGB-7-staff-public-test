@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 10,
+  "revision": 11,
   "employees": [
     {
       "id": "test-1",
@@ -44,6 +44,14 @@
       "tag": "1568553578233204748",
       "rank": 6,
       "last_promotion_at": "2026-12-28T12:49:24.270Z"
+    },
+    {
+      "id": "a2066a52-0e51-4476-93a6-72d489ed6b12",
+      "name": "Даниил Мартыненко",
+      "stat": "696-990",
+      "tag": "1445326002921275395",
+      "rank": 8,
+      "last_promotion_at": "2026-12-28T12:49:30.685Z"
     }
   ],
   "requests": [
@@ -85,14 +93,14 @@
       "tag": "1445326002921275395",
       "rank": 9,
       "id": "2f0822e2-54bb-4ec1-b0bf-415c465fa266",
-      "employee_id": null,
+      "employee_id": "a2066a52-0e51-4476-93a6-72d489ed6b12",
       "kind": "promotion",
       "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1587073478920511581",
       "target_rank": 8,
       "when": "unknown",
       "created_at": "2026-12-28T12:33:23.307Z",
-      "status": "pending",
-      "decision_at": null,
+      "status": "approved",
+      "decision_at": "2026-12-28T12:49:30.685Z",
       "decision_reason": ""
     },
     {
