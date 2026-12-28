@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 13,
+  "revision": 14,
   "employees": [
     {
       "id": "test-1",
@@ -19,7 +19,9 @@
       "stat": "002-002",
       "tag": "222222222222222222",
       "rank": 9,
-      "last_promotion_at": null
+      "last_promotion_at": null,
+      "dismissed_at": "2026-12-28T13:03:46.758Z",
+      "last_dismissed_at": "2026-12-28T13:03:46.758Z"
     },
     {
       "id": "72a8abe6-4d75-4df4-bcb0-d1ba69aaa999",
