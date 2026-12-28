@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 22,
+  "revision": 23,
   "employees": [
     {
       "id": "test-1",
@@ -78,6 +78,14 @@
       "tag": "1438525362320703539",
       "rank": 10,
       "last_promotion_at": null
+    },
+    {
+      "id": "6ca34a6b-c951-4b1a-b165-e5867d377a9c",
+      "name": "Гусько Андрей",
+      "stat": "812-480",
+      "tag": "1155448417200373861",
+      "rank": 9,
+      "last_promotion_at": "2026-12-28T19:34:32.126Z"
     }
   ],
   "requests": [
@@ -87,14 +95,14 @@
       "tag": "1155448417200373861",
       "rank": 10,
       "id": "4fe49026-4e1f-42ab-a46d-b803daa0977e",
-      "employee_id": null,
+      "employee_id": "6ca34a6b-c951-4b1a-b165-e5867d377a9c",
       "kind": "promotion",
       "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1587178657602998364",
       "target_rank": 9,
       "when": "unknown",
       "created_at": "2026-12-28T19:18:01.726Z",
-      "status": "pending",
-      "decision_at": null,
+      "status": "approved",
+      "decision_at": "2026-12-28T19:34:32.126Z",
       "decision_reason": ""
     },
     {
