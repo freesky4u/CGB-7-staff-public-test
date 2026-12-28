@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 19,
+  "revision": 20,
   "employees": [
     {
       "id": "test-1",
@@ -70,6 +70,14 @@
       "tag": "1216439373646659605",
       "rank": 9,
       "last_promotion_at": "2026-12-28T14:31:17.921Z"
+    },
+    {
+      "id": "e04f1dc5-11ec-4bc7-b2db-ccd022a24268",
+      "name": "Егор Летов",
+      "stat": "959-994",
+      "tag": "1438525362320703539",
+      "rank": 10,
+      "last_promotion_at": null
     }
   ],
   "requests": [
@@ -95,7 +103,7 @@
       "tag": "1438525362320703539",
       "rank": 10,
       "id": "7ed68be5-4dd3-4119-a829-920bf6f6f491",
-      "employee_id": null,
+      "employee_id": "e04f1dc5-11ec-4bc7-b2db-ccd022a24268",
       "kind": "promotion",
       "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1587099059334676511",
       "target_rank": 9,
