@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 7,
+  "revision": 8,
   "employees": [
     {
       "id": "test-1",
@@ -39,6 +39,22 @@
     }
   ],
   "requests": [
+    {
+      "name": "Борис Олигархович",
+      "stat": "504-924",
+      "tag": "809027712999358465",
+      "rank": 6,
+      "id": "e87a1dcf-b85a-4c11-8eb9-eae45408880a",
+      "employee_id": "f3052c48-3fe5-4663-980f-f2bd98709b28",
+      "kind": "promotion",
+      "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1587083496617148509",
+      "target_rank": 5,
+      "when": "yes",
+      "created_at": "2026-12-28T12:44:09.351Z",
+      "status": "pending",
+      "decision_at": null,
+      "decision_reason": ""
+    },
     {
       "name": "Даниил Мартыненко",
       "stat": "696-990",
