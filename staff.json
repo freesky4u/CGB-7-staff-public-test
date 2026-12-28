@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 20,
+  "revision": 21,
   "employees": [
     {
       "id": "test-1",
@@ -81,6 +81,22 @@
     }
   ],
   "requests": [
+    {
+      "name": "Монаков Максим",
+      "stat": "545-898",
+      "tag": "1569991573742026803",
+      "rank": 10,
+      "id": "d12a7083-4d0e-442f-b129-c74215fbc3fb",
+      "employee_id": null,
+      "kind": "promotion",
+      "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1587168745346961419",
+      "target_rank": 9,
+      "when": "unknown",
+      "created_at": "2026-12-28T19:11:11.730Z",
+      "status": "pending",
+      "decision_at": null,
+      "decision_reason": ""
+    },
     {
       "name": "Евгений Лысенков",
       "stat": "130-262",
