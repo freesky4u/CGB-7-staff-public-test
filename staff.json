@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 18,
+  "revision": 19,
   "employees": [
     {
       "id": "test-1",
@@ -62,6 +62,14 @@
       "tag": "1076897245288464406",
       "rank": 7,
       "last_promotion_at": "2026-12-28T13:03:09.888Z"
+    },
+    {
+      "id": "b7f92b31-ae56-4810-b557-e0afd5133bf6",
+      "name": "Евгений Лысенков",
+      "stat": "130-262",
+      "tag": "1216439373646659605",
+      "rank": 9,
+      "last_promotion_at": "2026-12-28T14:31:17.921Z"
     }
   ],
   "requests": [
@@ -71,14 +79,14 @@
       "tag": "1216439373646659605",
       "rank": 10,
       "id": "b778520d-9002-4946-abfb-3953734bad2f",
-      "employee_id": null,
+      "employee_id": "b7f92b31-ae56-4810-b557-e0afd5133bf6",
       "kind": "promotion",
       "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1587102249878818878",
       "target_rank": 9,
       "when": "no",
       "created_at": "2026-12-28T13:51:06.594Z",
-      "status": "pending",
-      "decision_at": null,
+      "status": "approved",
+      "decision_at": "2026-12-28T14:31:17.921Z",
       "decision_reason": ""
     },
     {
