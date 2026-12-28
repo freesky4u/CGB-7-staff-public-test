@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 25,
+  "revision": 26,
   "employees": [
     {
       "id": "test-1",
@@ -94,6 +94,14 @@
       "tag": "1569991573742026803",
       "rank": 9,
       "last_promotion_at": "2026-12-28T19:34:48.733Z"
+    },
+    {
+      "id": "dd4e87e0-67e6-49b7-85fa-9ae57eca4978",
+      "name": "Алиса Иванова",
+      "stat": "474-889",
+      "tag": "1584622149069574306",
+      "rank": 4,
+      "last_promotion_at": "2026-12-28T19:42:07.394Z"
     }
   ],
   "requests": [
@@ -103,15 +111,15 @@
       "tag": "1584622149069574306",
       "rank": 5,
       "id": "01f7cff6-5337-4221-b542-689b3b330f10",
-      "employee_id": null,
+      "employee_id": "dd4e87e0-67e6-49b7-85fa-9ae57eca4978",
       "kind": "promotion",
       "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1587156804784357509",
       "target_rank": 4,
       "when": "no",
       "created_at": "2026-12-28T19:41:31.913Z",
-      "status": "pending",
-      "decision_at": null,
-      "decision_reason": ""
+      "status": "approved",
+      "decision_at": "2026-12-28T19:42:07.394Z",
+      "decision_reason": "Массовое утверждение"
     },
     {
       "name": "Гусько Андрей",
