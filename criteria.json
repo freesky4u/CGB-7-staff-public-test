@@ -9,36 +9,7 @@
     {
       "pmp": {
         "enabled": true,
-        "count": 10
-      },
-      "tablets": {
-        "enabled": true,
-        "count": 10
-      },
-      "supplies": {
-        "enabled": false,
-        "count": 1
-      },
-      "patrol": {
-        "enabled": true,
-        "minutes": 60,
-        "interval": 20
-      },
-      "lecture": {
-        "enabled": false,
-        "text": "Прослушать лекцию",
-        "url": ""
-      },
-      "exam": {
-        "enabled": false,
-        "text": "Сдать экзамен",
-        "url": ""
-      }
-    },
-    {
-      "pmp": {
-        "enabled": true,
-        "count": 10
+        "count": 20
       },
       "tablets": {
         "enabled": true,
@@ -67,11 +38,40 @@
     {
       "pmp": {
         "enabled": true,
-        "count": 17
+        "count": 25
       },
       "tablets": {
         "enabled": true,
         "count": 25
+      },
+      "supplies": {
+        "enabled": false,
+        "count": 1
+      },
+      "patrol": {
+        "enabled": true,
+        "minutes": 60,
+        "interval": 20
+      },
+      "lecture": {
+        "enabled": false,
+        "text": "Прослушать лекцию",
+        "url": ""
+      },
+      "exam": {
+        "enabled": false,
+        "text": "Сдать экзамен",
+        "url": ""
+      }
+    },
+    {
+      "pmp": {
+        "enabled": true,
+        "count": 25
+      },
+      "tablets": {
+        "enabled": true,
+        "count": 30
       },
       "supplies": {
         "enabled": false,
@@ -96,7 +96,7 @@
     {
       "pmp": {
         "enabled": true,
-        "count": 20
+        "count": 30
       },
       "tablets": {
         "enabled": true,
@@ -125,11 +125,11 @@
     {
       "pmp": {
         "enabled": true,
-        "count": 25
+        "count": 35
       },
       "tablets": {
         "enabled": true,
-        "count": 40
+        "count": 45
       },
       "supplies": {
         "enabled": false,
@@ -154,7 +154,7 @@
     {
       "pmp": {
         "enabled": true,
-        "count": 30
+        "count": 35
       },
       "tablets": {
         "enabled": true,
