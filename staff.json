@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 28,
+  "revision": 29,
   "employees": [
     {
       "id": "test-1",
@@ -105,6 +105,22 @@
     }
   ],
   "requests": [
+    {
+      "name": "Гусько Андрей",
+      "stat": "812-480",
+      "tag": "1155448417200373861",
+      "rank": 9,
+      "id": "55fa5079-4488-48f3-b955-a2f6e2b30c0a",
+      "employee_id": "6ca34a6b-c951-4b1a-b165-e5867d377a9c",
+      "kind": "promotion",
+      "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1587450361302753311",
+      "target_rank": 8,
+      "when": "no",
+      "created_at": "2026-12-29T14:07:57.991Z",
+      "status": "pending",
+      "decision_at": null,
+      "decision_reason": ""
+    },
     {
       "name": "Алиса Иванова",
       "stat": "474-889",
