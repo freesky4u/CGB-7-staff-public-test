@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 39,
+  "revision": 40,
   "employees": [
     {
       "id": "test-1",
@@ -121,6 +121,22 @@
     }
   ],
   "requests": [
+    {
+      "name": "Максим Монаков",
+      "stat": "545-898",
+      "tag": "1569991573742026803",
+      "rank": 9,
+      "id": "65704761-fc2d-4863-be4d-8bfbb796d486",
+      "employee_id": "daf02077-0ed0-40e6-8da9-ef63c13424e0",
+      "kind": "promotion",
+      "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1587502485575172228",
+      "target_rank": 8,
+      "when": "unknown",
+      "created_at": "2026-12-29T18:28:26.243Z",
+      "status": "pending",
+      "decision_at": null,
+      "decision_reason": ""
+    },
     {
       "name": "Александр Карамзин",
       "stat": "515-159",
