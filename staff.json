@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 35,
+  "revision": 36,
   "employees": [
     {
       "id": "test-1",
@@ -81,7 +81,7 @@
     },
     {
       "id": "6ca34a6b-c951-4b1a-b165-e5867d377a9c",
-      "name": "Гусько Андрей",
+      "name": "Андрей Гусько",
       "stat": "812-480",
       "tag": "1155448417200373861",
       "rank": 8,
