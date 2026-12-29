@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 32,
+  "revision": 33,
   "employees": [
     {
       "id": "test-1",
@@ -84,8 +84,8 @@
       "name": "Гусько Андрей",
       "stat": "812-480",
       "tag": "1155448417200373861",
-      "rank": 9,
-      "last_promotion_at": "2026-12-28T19:34:32.126Z"
+      "rank": 8,
+      "last_promotion_at": "2026-12-29T14:28:27.507Z"
     },
     {
       "id": "daf02077-0ed0-40e6-8da9-ef63c13424e0",
@@ -149,9 +149,9 @@
       "target_rank": 8,
       "when": "no",
       "created_at": "2026-12-29T14:07:57.991Z",
-      "status": "pending",
-      "decision_at": null,
-      "decision_reason": ""
+      "status": "approved",
+      "decision_at": "2026-12-29T14:28:27.507Z",
+      "decision_reason": "Массовое утверждение"
     },
     {
       "name": "Алиса Иванова",
