@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 26,
+  "revision": 27,
   "employees": [
     {
       "id": "test-1",
@@ -76,8 +76,8 @@
       "name": "Егор Летов",
       "stat": "959-994",
       "tag": "1438525362320703539",
-      "rank": 10,
-      "last_promotion_at": null
+      "rank": 9,
+      "last_promotion_at": "2026-12-29T06:06:12.183Z"
     },
     {
       "id": "6ca34a6b-c951-4b1a-b165-e5867d377a9c",
@@ -181,8 +181,8 @@
       "target_rank": 9,
       "when": "yes",
       "created_at": "2026-12-28T13:27:49.527Z",
-      "status": "pending",
-      "decision_at": null,
+      "status": "approved",
+      "decision_at": "2026-12-29T06:06:12.183Z",
       "decision_reason": ""
     },
     {
