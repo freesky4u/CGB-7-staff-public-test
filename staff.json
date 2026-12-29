@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 38,
+  "revision": 39,
   "employees": [
     {
       "id": "test-1",
@@ -110,6 +110,14 @@
       "tag": "1289276783988051983",
       "rank": 8,
       "last_promotion_at": "2026-12-29T14:28:33.644Z"
+    },
+    {
+      "id": "ce143634-f964-4408-a280-8b5ecb4fb4cc",
+      "name": "Александр Карамзин",
+      "stat": "515-159",
+      "tag": "694172323909206056",
+      "rank": 9,
+      "last_promotion_at": null
     }
   ],
   "requests": [
@@ -119,14 +127,14 @@
       "tag": "694172323909206056",
       "rank": 9,
       "id": "6816fbf5-db9d-495c-b9e6-929d2c8afd8f",
-      "employee_id": null,
+      "employee_id": "ce143634-f964-4408-a280-8b5ecb4fb4cc",
       "kind": "hire",
       "link": "",
       "target_rank": 9,
       "when": "unknown",
       "created_at": "2026-12-29T15:31:59.831Z",
-      "status": "pending",
-      "decision_at": null,
+      "status": "approved",
+      "decision_at": "2026-12-29T15:32:41.958Z",
       "decision_reason": ""
     },
     {
