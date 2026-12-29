@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 31,
+  "revision": 32,
   "employees": [
     {
       "id": "test-1",
@@ -105,6 +105,22 @@
     }
   ],
   "requests": [
+    {
+      "name": "Егор Базанов",
+      "stat": "591-449",
+      "tag": "1289276783988051983",
+      "rank": 9,
+      "id": "3b4e852b-30dd-4511-bae9-b3d679852f34",
+      "employee_id": null,
+      "kind": "promotion",
+      "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1587460170378649601",
+      "target_rank": 8,
+      "when": "unknown",
+      "created_at": "2026-12-29T14:21:17.805Z",
+      "status": "pending",
+      "decision_at": null,
+      "decision_reason": ""
+    },
     {
       "name": "Егор Базанов",
       "stat": "591-449",
