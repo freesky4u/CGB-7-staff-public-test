@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 42,
+  "revision": 43,
   "employees": [
     {
       "id": "test-1",
@@ -68,8 +68,8 @@
       "name": "Евгений Лысенков",
       "stat": "130-262",
       "tag": "1216439373646659605",
-      "rank": 9,
-      "last_promotion_at": "2026-12-28T14:31:17.921Z"
+      "rank": 8,
+      "last_promotion_at": "2026-12-29T20:02:32.592Z"
     },
     {
       "id": "e04f1dc5-11ec-4bc7-b2db-ccd022a24268",
