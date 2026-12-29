@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 41,
+  "revision": 42,
   "employees": [
     {
       "id": "test-1",
@@ -60,8 +60,8 @@
       "name": "Максим Кузнецов",
       "stat": "651-323",
       "tag": "1076897245288464406",
-      "rank": 7,
-      "last_promotion_at": "2026-12-28T13:03:09.888Z"
+      "rank": 6,
+      "last_promotion_at": "2026-12-29T18:50:31.611Z"
     },
     {
       "id": "b7f92b31-ae56-4810-b557-e0afd5133bf6",
@@ -133,8 +133,8 @@
       "target_rank": 6,
       "when": "no",
       "created_at": "2026-12-29T18:35:53.500Z",
-      "status": "pending",
-      "decision_at": null,
+      "status": "approved",
+      "decision_at": "2026-12-29T18:50:31.611Z",
       "decision_reason": ""
     },
     {
