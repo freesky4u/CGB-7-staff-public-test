@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 46,
+  "revision": 47,
   "employees": [
     {
       "id": "test-1",
@@ -129,6 +129,22 @@
     }
   ],
   "requests": [
+    {
+      "name": "Новицкий Марат",
+      "stat": "708-618",
+      "tag": "1455277127824969752",
+      "rank": 9,
+      "id": "283b304f-934c-46a1-93e4-f8e7b7630724",
+      "employee_id": null,
+      "kind": "promotion",
+      "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1587899280948207732",
+      "target_rank": 8,
+      "when": "yes",
+      "created_at": "2026-12-30T19:16:30.184Z",
+      "status": "pending",
+      "decision_at": null,
+      "decision_reason": ""
+    },
     {
       "name": "Царёв Егор",
       "stat": "764-356",
