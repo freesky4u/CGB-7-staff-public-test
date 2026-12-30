@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 45,
+  "revision": 46,
   "employees": [
     {
       "id": "test-1",
@@ -118,6 +118,14 @@
       "tag": "694172323909206056",
       "rank": 9,
       "last_promotion_at": null
+    },
+    {
+      "id": "484566aa-902e-4302-b45b-afd88f012779",
+      "name": "Царёв Егор",
+      "stat": "764-356",
+      "tag": "1517781668683841567",
+      "rank": 9,
+      "last_promotion_at": "2026-12-30T13:44:34.633Z"
     }
   ],
   "requests": [
@@ -127,14 +135,14 @@
       "tag": "1517781668683841567",
       "rank": 10,
       "id": "b10c6f24-f80b-40fb-b5c8-be0383bd0ff8",
-      "employee_id": null,
+      "employee_id": "484566aa-902e-4302-b45b-afd88f012779",
       "kind": "promotion",
       "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1587740578005778475",
       "target_rank": 9,
       "when": "no",
       "created_at": "2026-12-30T08:57:16.441Z",
-      "status": "pending",
-      "decision_at": null,
+      "status": "approved",
+      "decision_at": "2026-12-30T13:44:34.633Z",
       "decision_reason": ""
     },
     {
