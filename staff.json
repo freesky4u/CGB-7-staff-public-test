@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 47,
+  "revision": 48,
   "employees": [
     {
       "id": "test-1",
@@ -129,6 +129,22 @@
     }
   ],
   "requests": [
+    {
+      "name": "Дернов Михаил",
+      "stat": "859-716",
+      "tag": "1292140635305938987",
+      "rank": 10,
+      "id": "d4cc2a8d-7eec-459e-b5ac-01616e79ad70",
+      "employee_id": null,
+      "kind": "promotion",
+      "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1587908809093808249",
+      "target_rank": 9,
+      "when": "yes",
+      "created_at": "2026-12-30T19:20:59.054Z",
+      "status": "pending",
+      "decision_at": null,
+      "decision_reason": ""
+    },
     {
       "name": "Новицкий Марат",
       "stat": "708-618",
