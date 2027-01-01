@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 50,
+  "revision": 51,
   "employees": [
     {
       "id": "test-1",
@@ -129,6 +129,22 @@
     }
   ],
   "requests": [
+    {
+      "name": "Смирнов Артем",
+      "stat": "208-828",
+      "tag": "1477752560637972574",
+      "rank": 10,
+      "id": "f5cc955b-fae1-443e-9fe0-a110b7cf9c6d",
+      "employee_id": null,
+      "kind": "promotion",
+      "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1588551882228375705",
+      "target_rank": 9,
+      "when": "no",
+      "created_at": "2027-01-01T14:21:42.184Z",
+      "status": "pending",
+      "decision_at": null,
+      "decision_reason": ""
+    },
     {
       "name": "Платон Лэйг",
       "stat": "720-059",
