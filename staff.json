@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 54,
+  "revision": 55,
   "employees": [
     {
       "id": "test-1",
@@ -169,6 +169,22 @@
     }
   ],
   "requests": [
+    {
+      "name": "Андрей Гусько",
+      "stat": "812-480",
+      "tag": "1155448417200373861",
+      "rank": 8,
+      "id": "9f607f09-1309-4490-884f-058259eb7b01",
+      "employee_id": "6ca34a6b-c951-4b1a-b165-e5867d377a9c",
+      "kind": "promotion",
+      "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1588992921992957993",
+      "target_rank": 7,
+      "when": "no",
+      "created_at": "2027-01-02T19:43:57.427Z",
+      "status": "pending",
+      "decision_at": null,
+      "decision_reason": ""
+    },
     {
       "name": "Саймон Самураев",
       "stat": "489-523",
