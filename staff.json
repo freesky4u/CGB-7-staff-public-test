@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 51,
+  "revision": 52,
   "employees": [
     {
       "id": "test-1",
@@ -68,8 +68,8 @@
       "name": "Евгений Лысенков",
       "stat": "130-262",
       "tag": "1216439373646659605",
-      "rank": 8,
-      "last_promotion_at": "2026-12-29T20:02:32.592Z"
+      "rank": 7,
+      "last_promotion_at": "2027-01-02T12:01:46.277Z"
     },
     {
       "id": "e04f1dc5-11ec-4bc7-b2db-ccd022a24268",
@@ -92,8 +92,8 @@
       "name": "Максим Монаков",
       "stat": "545-898",
       "tag": "1569991573742026803",
-      "rank": 9,
-      "last_promotion_at": "2026-12-28T19:34:48.733Z"
+      "rank": 8,
+      "last_promotion_at": "2027-01-02T12:01:46.277Z"
     },
     {
       "id": "dd4e87e0-67e6-49b7-85fa-9ae57eca4978",
@@ -126,6 +126,46 @@
       "tag": "1517781668683841567",
       "rank": 9,
       "last_promotion_at": "2026-12-30T13:44:34.633Z"
+    },
+    {
+      "id": "fe8151d9-6837-41bd-b492-8d6554246d9a",
+      "name": "Новицкий Марат",
+      "stat": "708-618",
+      "tag": "1455277127824969752",
+      "rank": 8,
+      "last_promotion_at": "2027-01-02T12:01:46.277Z"
+    },
+    {
+      "id": "e8678e9f-899c-4d68-8812-691a1cb75736",
+      "name": "Дернов Михаил",
+      "stat": "859-716",
+      "tag": "1292140635305938987",
+      "rank": 9,
+      "last_promotion_at": "2027-01-02T12:01:46.277Z"
+    },
+    {
+      "id": "99237db9-c901-4ff6-9575-6eeb8f61d299",
+      "name": "Милад Белов",
+      "stat": "854-027",
+      "tag": "938128986318463047",
+      "rank": 7,
+      "last_promotion_at": "2027-01-02T12:01:46.277Z"
+    },
+    {
+      "id": "befc0827-e962-4cdb-bdd2-124dd7903827",
+      "name": "Платон Лэйг",
+      "stat": "720-059",
+      "tag": "1367191570910019715",
+      "rank": 9,
+      "last_promotion_at": "2027-01-02T12:01:46.277Z"
+    },
+    {
+      "id": "2da216f1-c344-4206-b10a-297a133cc34c",
+      "name": "Смирнов Артем",
+      "stat": "208-828",
+      "tag": "1477752560637972574",
+      "rank": 9,
+      "last_promotion_at": "2027-01-02T12:01:46.277Z"
     }
   ],
   "requests": [
@@ -135,15 +175,15 @@
       "tag": "1477752560637972574",
       "rank": 10,
       "id": "f5cc955b-fae1-443e-9fe0-a110b7cf9c6d",
-      "employee_id": null,
+      "employee_id": "2da216f1-c344-4206-b10a-297a133cc34c",
       "kind": "promotion",
       "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1588551882228375705",
       "target_rank": 9,
       "when": "no",
       "created_at": "2027-01-01T14:21:42.184Z",
-      "status": "pending",
-      "decision_at": null,
-      "decision_reason": ""
+      "status": "approved",
+      "decision_at": "2027-01-02T12:01:46.277Z",
+      "decision_reason": "Массовое утверждение"
     },
     {
       "name": "Платон Лэйг",
@@ -151,15 +191,15 @@
       "tag": "1367191570910019715",
       "rank": 10,
       "id": "df92b908-ff74-4140-9345-0015ba5fa8d7",
-      "employee_id": null,
+      "employee_id": "befc0827-e962-4cdb-bdd2-124dd7903827",
       "kind": "promotion",
       "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1588524747564515491",
       "target_rank": 9,
       "when": "yes",
       "created_at": "2027-01-01T14:20:55.733Z",
-      "status": "pending",
-      "decision_at": null,
-      "decision_reason": ""
+      "status": "approved",
+      "decision_at": "2027-01-02T12:01:46.277Z",
+      "decision_reason": "Массовое утверждение"
     },
     {
       "name": "Милад Белов",
@@ -167,15 +207,15 @@
       "tag": "938128986318463047",
       "rank": 8,
       "id": "edb178f8-cae5-4dd7-835b-ab4a2460afc5",
-      "employee_id": null,
+      "employee_id": "99237db9-c901-4ff6-9575-6eeb8f61d299",
       "kind": "promotion",
       "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1588514099657187420",
       "target_rank": 7,
       "when": "yes",
       "created_at": "2027-01-01T14:19:10.419Z",
-      "status": "pending",
-      "decision_at": null,
-      "decision_reason": ""
+      "status": "approved",
+      "decision_at": "2027-01-02T12:01:46.277Z",
+      "decision_reason": "Массовое утверждение"
     },
     {
       "name": "Дернов Михаил",
@@ -183,15 +223,15 @@
       "tag": "1292140635305938987",
       "rank": 10,
       "id": "d4cc2a8d-7eec-459e-b5ac-01616e79ad70",
-      "employee_id": null,
+      "employee_id": "e8678e9f-899c-4d68-8812-691a1cb75736",
       "kind": "promotion",
       "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1587908809093808249",
       "target_rank": 9,
       "when": "yes",
       "created_at": "2026-12-30T19:20:59.054Z",
-      "status": "pending",
-      "decision_at": null,
-      "decision_reason": ""
+      "status": "approved",
+      "decision_at": "2027-01-02T12:01:46.277Z",
+      "decision_reason": "Массовое утверждение"
     },
     {
       "name": "Новицкий Марат",
@@ -199,15 +239,15 @@
       "tag": "1455277127824969752",
       "rank": 9,
       "id": "283b304f-934c-46a1-93e4-f8e7b7630724",
-      "employee_id": null,
+      "employee_id": "fe8151d9-6837-41bd-b492-8d6554246d9a",
       "kind": "promotion",
       "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1587899280948207732",
       "target_rank": 8,
       "when": "yes",
       "created_at": "2026-12-30T19:16:30.184Z",
-      "status": "pending",
-      "decision_at": null,
-      "decision_reason": ""
+      "status": "approved",
+      "decision_at": "2027-01-02T12:01:46.277Z",
+      "decision_reason": "Массовое утверждение"
     },
     {
       "name": "Царёв Егор",
@@ -237,9 +277,9 @@
       "target_rank": 7,
       "when": "no",
       "created_at": "2026-12-29T21:07:30.142Z",
-      "status": "pending",
-      "decision_at": null,
-      "decision_reason": ""
+      "status": "approved",
+      "decision_at": "2027-01-02T12:01:46.277Z",
+      "decision_reason": "Массовое утверждение"
     },
     {
       "name": "Максим Кузнецов",
@@ -269,9 +309,9 @@
       "target_rank": 8,
       "when": "unknown",
       "created_at": "2026-12-29T18:28:26.243Z",
-      "status": "pending",
-      "decision_at": null,
-      "decision_reason": ""
+      "status": "approved",
+      "decision_at": "2027-01-02T12:01:46.277Z",
+      "decision_reason": "Массовое утверждение"
     },
     {
       "name": "Александр Карамзин",
