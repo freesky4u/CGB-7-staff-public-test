@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "mode": "test",
-  "revision": 53,
+  "revision": 54,
   "employees": [
     {
       "id": "test-1",
@@ -169,6 +169,22 @@
     }
   ],
   "requests": [
+    {
+      "name": "Саймон Самураев",
+      "stat": "489-523",
+      "tag": "1028663887538704385",
+      "rank": 8,
+      "id": "e973a7f4-2499-4ec5-9806-1a6e2879ba37",
+      "employee_id": null,
+      "kind": "promotion",
+      "link": "https://discord.com/channels/1367600737579958312/1367601455481098440/1588891408251752603",
+      "target_rank": 7,
+      "when": "yes",
+      "created_at": "2027-01-02T12:25:27.942Z",
+      "status": "pending",
+      "decision_at": null,
+      "decision_reason": ""
+    },
     {
       "name": "Милад Белов",
       "stat": "854-027",
